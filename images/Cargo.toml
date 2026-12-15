@@ -1,0 +1,11 @@
+[package]
+name = "metallum-images"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "metallum-images"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = "1"

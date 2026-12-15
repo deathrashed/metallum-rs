@@ -1,0 +1,23 @@
+[package]
+name = "metallum"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Metal Archives from the command line: search, resolve, parse, crawl, serve"
+
+[[bin]]
+name = "metallum"
+path = "src/main.rs"
+
+[dependencies]
+http-body-util = "0.1.5"
+hyper = { version = "1.13.0", features = ["server", "http1"] }
+hyper-util = { version = "0.1.21", features = ["server", "http1", "tokio"] }
+indexmap = "2"
+nix = { version = "0.32.0", features = ["signal", "fs"] }
+regex = "1"
+rusqlite = "0.43.0"
+sha1 = "0.11.0"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "net", "signal"] }
+
+[workspace]
